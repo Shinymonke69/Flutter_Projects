@@ -1,54 +1,9 @@
+import 'package:aula_01/home_page.dart';
 import 'package:flutter/material.dart';
 
 void main() {
-  tiposDeDados();
-  estruturasDeControle(20);
-  print(apresentarAluno("Gabriel", 20, true));
-  listasEMapas();
   runApp(const MyApp());
 }
-
-void tiposDeDados(){
-  String nome = "Gabriel";
-  int idade = 20;
-  double altura = 1.73;
-  bool estudoFlutter = true;
-
-  print('--- Tipos de Dados ---');
-  print('Nome: $nome');
-  print('Idade: $idade');
-  print('Altura: $altura');
-  print('Estudo Flutter: $estudoFlutter');
-}
-
-void estruturasDeControle(int idade){
-
-  print('--- Estruturas de Controle');
-
-  if(idade >= 18){
-    print('Maior de Idade');
-  } else {
-    print('Menor de Idade');
-  }
-}
-
-String apresentarAluno(String nome, int idade, bool estudoFlutter){
-  return 'Olá, meu nome é $nome, tenho $idade anos e estou aprendendo Flutter: $estudoFlutter';
-}
-
-void listasEMapas(){
-  print('--- Listas e Mapas ---');
-
-  List<String> linguagens = ["C", "Java", "Python"];
-  linguagens.forEach((linguagens) => print("Linguagens Favoritas é: $linguagens"));
-
-  Map<String, int> materias = {"LPOO": 80, "ES": 85, "ENG SOFT": 78};
-
-  materias.forEach((materia, horas){
-    print('Materias cursadas: $materia com $horas horas');
-  });
-}
-
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
@@ -56,27 +11,9 @@ class MyApp extends StatelessWidget {
   // This widget is the root of your application.
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
-      title: 'Flutter Demo',
-      theme: ThemeData(
-        // This is the theme of your application.
-        //
-        // TRY THIS: Try running your application with "flutter run". You'll see
-        // the application has a purple toolbar. Then, without quitting the app,
-        // try changing the seedColor in the colorScheme below to Colors.green
-        // and then invoke "hot reload" (save your changes or press the "hot
-        // reload" button in a Flutter-supported IDE, or press "r" if you used
-        // the command line to start the app).
-        //
-        // Notice that the counter didn't reset back to zero; the application
-        // state is not lost during the reload. To reset the state, use hot
-        // restart instead.
-        //
-        // This works for code too, not just values: Most code changes can be
-        // tested with just a hot reload.
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
-      ),
-      home: const MyHomePage(title: 'Flutter Demo Home Page'),
+    return const MaterialApp(
+      title: 'Meu primeiro App',
+      home: HomePage(),
     );
   }
 }
